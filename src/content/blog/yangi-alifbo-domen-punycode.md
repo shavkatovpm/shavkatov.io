@@ -6,26 +6,26 @@ description_en: "Do the new Uzbek letters ş, ç, ö, ğ work in domain names, d
 date: 2026-12-13
 type: educational
 tags: ["domen", "Punycode", "yangi alifbo", "SEO", "O'zbekiston"]
-tldr: "Brauzerga toşkent.uz deb yozish mumkin: brauzer uni Punycode yordamida xn--tokent-xjb.uz ko'rinishiga o'tkazadi. Lekin .uz qoidalari hozir faqat a–z harflari, 0–9 raqamlari va defisli nomlarni ro'yxatdan o'tkazishga ruxsat beradi, shuning uchun bunday domen .uz'da ochilmaydi. toshkent.uz va toşkent.uz internet uchun ikki alohida domen. Amaldagi domeningizni o'zgartirishga shoshilmang."
-tldr_en: "You can type toşkent.uz into a browser: it converts the name with Punycode into xn--tokent-xjb.uz. However, current .uz rules only allow names made of a–z, 0–9 and hyphens, so such a domain cannot be registered under .uz. To the internet, toshkent.uz and toşkent.uz are two different domains. Don't rush to change your existing domain."
+tldr: "Ha, ş, ç, ö, ğ harfli .uz domen ochsa bo'ladi. Brauzer toşkent.uz ni Punycode yordamida xn--tokent-xjb.uz ko'rinishiga o'tkazadi, reyestrda ham domen aynan shu ko'rinishda ro'yxatdan o'tadi. Men şavkatov.uz (xn--avkatov-8pb.uz) domenini 2026-yil 13-dekabrda shu tarzda sotib oldim. Lekin toshkent.uz va toşkent.uz internet uchun ikki alohida domen. Asosiy domeningizni almashtirishga shoshilmang: yangi yozilishni qo'shimcha domen sifatida olib, asosiy saytga yo'naltirish xavfsizroq."
+tldr_en: "Yes, you can register a .uz domain with ş, ç, ö or ğ. Browsers convert toşkent.uz with Punycode into xn--tokent-xjb.uz, and the registry records the domain in that form. I registered şavkatov.uz (xn--avkatov-8pb.uz) this way on 13 December 2026. But to the internet, toshkent.uz and toşkent.uz are two separate domains. Don't rush to replace your main domain: registering the new spelling as an extra domain and redirecting it to your main site is safer."
 faq:
   - question: "Yangi alifbo bilan domenimni o'zgartirishim kerakmi?"
-    answer: "Hozircha yo'q. .uz zonasida ş, ç, ö, ğ harfli domen ro'yxatdan o'tkazilmaydi, amaldagi domeningiz esa ishlashda davom etadi. Domenni almashtirish SEO uchun ham xavfli: eski manzillardan yangisiga to'g'ri yo'naltirish qilinmasa, qidiruvdagi o'rinlar yo'qolishi mumkin."
+    answer: "Asosiy domenni almashtirish shart emas: amaldagi domeningiz ishlashda davom etadi. Domen almashtirish SEO uchun xavfli, chunki eski manzillardan yangisiga to'g'ri yo'naltirish qilinmasa, qidiruvdagi o'rinlar yo'qolishi mumkin. Brend nomingizning yangi alifbodagi yozilishini qo'shimcha domen sifatida band qilib, asosiy saytga 301 yo'naltirish qo'yish oqilonaroq."
   - question: "Punycode nima?"
     answer: "Punycode — lotin bo'lmagan yoki maxsus harfli domen nomini DNS tushunadigan oddiy ASCII ko'rinishiga o'giradigan kodlash usuli. Masalan, toşkent ko'rinishi xn--tokent-xjb bo'ladi. xn-- qo'shimchasi bu nom Punycode bilan kodlanganini bildiradi."
   - question: ".uz domenida ş yoki ç harfini ishlatsa bo'ladimi?"
-    answer: "cctld.uz'dagi ro'yxatdan o'tkazish nizomining 54-bandiga ko'ra .uz domen nomi faqat a–z lotin harflari, 0–9 raqamlari va defisdan iborat bo'lishi mumkin. Shuning uchun 2026-yil dekabr holatiga ko'ra ş, ç, ö, ğ harfli .uz domen ochib bo'lmaydi. Qoidalar o'zgarsa, buni registrator yoki cctld.uz e'lon qiladi."
+    answer: "Ha. Nizomning 54-bandi domen nomida faqat a–z, 0–9 va defisga ruxsat beradi, Punycode ko'rinishi (masalan, xn--avkatov-8pb) esa aynan shu belgilardan iborat. Shuning uchun domen reyestrda xn-- ko'rinishida ro'yxatdan o'tadi. şavkatov.uz shu tarzda 2026-yil 13-dekabrda ro'yxatdan o'tgan (WHOIS: ACTIVE). Har bir registrator bunday buyurtmani qabul qilishini oldindan aniqlashtirib oling."
   - question: "toshkent.uz va toşkent.uz bitta domenmi?"
     answer: "Yo'q. Odam uchun ular bir so'z bo'lsa ham, DNS uchun toshkent.uz va xn--tokent-xjb.uz butunlay boshqa nomlar. Ular turli egalarga tegishli bo'lishi va turli saytlarga olib borishi mumkin."
   - question: "Telegram yoki Instagram username'ini yangi alifboga o'tkazsa bo'ladimi?"
     answer: "Hozir yo'q. Bu platformalarning username'larida faqat oddiy lotin harflari, raqamlar va bir nechta belgi qabul qilinadi, ş yoki ç kabi harflar qo'llanmaydi."
 faq_en:
   - question: "Should I change my domain because of the new alphabet?"
-    answer: "Not now. The .uz registry does not register names with ş, ç, ö or ğ, and your existing domain keeps working. Changing a domain is also an SEO risk: without proper redirects from old URLs, search rankings can be lost."
+    answer: "You don't need to replace your main domain: it keeps working. A domain change is an SEO risk, because without proper redirects from old URLs, search rankings can be lost. A smarter move is to register your brand's new-alphabet spelling as an extra domain and 301-redirect it to your main site."
   - question: "What is Punycode?"
     answer: "Punycode is an encoding that turns a domain label with non-ASCII letters into a plain ASCII form that DNS understands. For example, toşkent becomes xn--tokent-xjb. The xn-- prefix signals a Punycode-encoded label."
   - question: "Can I use ş or ç in a .uz domain?"
-    answer: "Clause 54 of the .uz registration regulation on cctld.uz allows only Latin letters a–z, digits 0–9 and hyphens. As of December 2026, a .uz domain with ş, ç, ö or ğ cannot be registered. If the rules change, cctld.uz or registrars will announce it."
+    answer: "Yes. Clause 54 of the regulation allows only a–z, 0–9 and hyphens, and the Punycode form (for example, xn--avkatov-8pb) consists of exactly those characters. So the domain is registered in its xn-- form. şavkatov.uz was registered this way on 13 December 2026 (WHOIS: ACTIVE). Check in advance that your registrar accepts such orders."
   - question: "Are toshkent.uz and toşkent.uz the same domain?"
     answer: "No. They may read as the same word to people, but to DNS toshkent.uz and xn--tokent-xjb.uz are completely different names. They can belong to different owners and lead to different websites."
   - question: "Can I switch my Telegram or Instagram username to the new alphabet?"
@@ -46,7 +46,7 @@ O'rganib chiqdim. Vaziyat kutganimdan ham yaxshiroq, ham yomonroq ekan.
 
 - **Brauzer `toşkent.uz` ni qabul qiladi.** Manzil satriga shunday yozsangiz, xato chiqmaydi.
 - **Lekin brauzer uni o'zi tarjima qiladi:** `toşkent.uz` → `xn--tokent-xjb.uz`. Bu tarjima usuli Punycode deyiladi.
-- **.uz zonasida bunday domenni hozir ochib bo'lmaydi.** Qoidalar faqat a–z, 0–9 va defisga ruxsat beradi.
+- **.uz zonasida bunday domen ochsa bo'ladi.** U reyestrda `xn--` ko'rinishida ro'yxatdan o'tadi. Men o'zim şavkatov.uz ni shunday sotib oldim.
 - **`toshkent.uz` va `toşkent.uz` — ikki alohida domen.** Biz uchun bitta so'z, internet uchun ikki xil manzil.
 
 Endi tartib bilan.
@@ -99,15 +99,28 @@ Lekin qaysi ko'rinish chiqmasin, serverga so'rov baribir `xn--` ko'rinishida ket
 
 ## .uz zonasida toşkent.uz ochsa bo'ladimi?
 
-Hozircha **yo'q**.
+**Ha, bo'ladi.** O'zim tekshirib ko'rdim: **şavkatov.uz** domenini sotib oldim.
 
-.uz domenlarini ro'yxatdan o'tkazish nizomining 54-bandida domen nomi faqat quyidagilardan iborat bo'lishi mumkinligi yozilgan: **a dan z gacha lotin harflari, 0 dan 9 gacha raqamlar va defis** ([cctld.uz nizomi](https://cctld.uz/info/polru/)). Ş, ç, ö, ğ bu ro'yxatda yo'q, IDN haqida alohida band ham yo'q. IANA ma'lumotlar bazasida ham .uz uchun IDN jadvali ko'rsatilmagan ([IANA](https://www.iana.org/domains/root/db/uz.html)).
+WHOIS'da u shunday ko'rinadi:
 
-O'zim ham tekshirdim: 2026-yil 13-dekabr holatiga ko'ra `xn--tokent-xjb.uz` DNS'da mavjud emas (NXDOMAIN javobi). Ya'ni `toşkent.uz` ni bossangiz, brauzer manzilni to'g'ri tarjima qiladi, lekin u yerda sayt yo'q.
+| Maydon | Qiymat |
+|---|---|
+| Domen | XN--AVKATOV-8PB.UZ |
+| Holati | ACTIVE |
+| Ro'yxatdan o'tgan sana | 2026-yil 13-dekabr |
 
-Demak, hozir holat shunday: **brauzer yangi harflarni tushunadi, .uz reyestri esa hali qabul qilmaydi.** Kelajakda qoidalar o'zgarishi mumkin, lekin bu haqda rasmiy e'lon yo'q. Shuning uchun "tez orada ochiladi" deb taxmin qilmayman.
+Ya'ni reyestr "şavkatov" degan nomni emas, uning Punycode ko'rinishini — `xn--avkatov-8pb` ni saqlaydi.
 
-Ba'zi xalqaro zonalar (masalan, .com) IDN ro'yxatdan o'tkazishni qo'llaydi. Qaysi harflar ruxsat etilishi esa har bir zona qoidasiga bog'liq — sotib olishdan oldin registratordan aniq so'rang.
+Qizig'i, bu .uz qoidalariga zid emas. Ro'yxatdan o'tkazish nizomining 54-bandida domen nomi faqat **a–z lotin harflari, 0–9 raqamlari va defisdan** iborat bo'lishi mumkinligi yozilgan ([cctld.uz nizomi](https://cctld.uz/info/polru/)). `xn--avkatov-8pb` esa aynan shu belgilardan tuzilgan. Qoida ş harfini emas, uning ASCII "tarjimasini" ko'radi.
+
+Ikki amaliy eslatma:
+
+- **Hamma registrator ham bunday buyurtmani qabul qiladi deb o'ylamang.** Sotib olishdan oldin so'rang. Ba'zi saytlarda nomni to'g'ridan-to'g'ri `xn--...` ko'rinishida kiritish kerak bo'lishi mumkin.
+- **Domen olingani — sayt tayyor degani emas.** Yangi domenga DNS va hosting sozlanmaguncha u hech narsa ko'rsatmaydi. Masalan, `toşkent.uz` ni bossangiz, brauzer manzilni to'g'ri tarjima qiladi, lekin 13-dekabr holatiga ko'ra `xn--tokent-xjb.uz` hali hech kim tomonidan band qilinmagan (DNS javobi: NXDOMAIN).
+
+Ba'zi xalqaro zonalar (masalan, .com) ham IDN ro'yxatdan o'tkazishni qo'llaydi. Qaysi harflar ruxsat etilishi har bir zona qoidasiga bog'liq.
+
+*Tuzatish: maqolaning birinchi versiyasida nizom matniga tayanib, bunday domenni .uz'da ochib bo'lmaydi deb yozgandim. Amalda ochsa bo'larkan — buni o'z domenim bilan tekshirib, matnni tuzatdim.*
 
 ## Nega toshkent.uz va toşkent.uz ikki xil domen?
 
@@ -118,7 +131,7 @@ Eng qiziq joyi shu. Biz uchun ular bitta so'zning ikki yozilishi. DNS uchun esa:
 
 Bu ikki butunlay boshqa matn. Ular turli egalarga tegishli bo'lishi va turli saytlarga olib borishi mumkin. Xuddi `sh` va `ş` o'rtasida hech qanday "qarindoshlik" yo'qdek.
 
-Agar kelajakda .uz IDN'ni qabul qilsa, biznes uchun yangi savol paydo bo'ladi: brendingizning yangi alifbodagi nomini boshqa birov band qilib qo'ymaydimi? Hozircha bu nazariy savol, lekin rasmiy e'lonlarni kuzatib borishga arziydi.
+Shuning uchun biznes uchun amaliy savol paydo bo'ladi: **brendingizning yangi alifbodagi nomini boshqa birov band qilib qo'ymaydimi?** Nomingizda sh, ch, o' yoki g' bo'lsa, yangi yozilishi ham kimdir sotib olishi mumkin bo'lgan alohida domen. Men şavkatov.uz ni aynan shu sababli oldim.
 
 ## Ijtimoiy tarmoqlar-chi?
 
@@ -130,7 +143,9 @@ Shuning uchun username'lar yangi alifbodan qat'i nazar ASCII ko'rinishida qoladi
 
 ### 1. Domenni o'zgartirishga shoshilmang
 
-Amaldagi domeningiz ishlaydi va qonun uni o'zgartirishni talab qilmaydi. Domen almashtirish SEO nuqtai nazaridan jiddiy ish: har bir eski sahifadan yangisiga 301 yo'naltirish qilinmasa, Google'dagi o'rinlar yo'qolishi mumkin ([Google: sayt ko'chirish qo'llanmasi](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)).
+Amaldagi domeningiz ishlaydi va qonun uni o'zgartirishni talab qilmaydi (bunday talab haqida ma'lumot topmadim). Domen almashtirish SEO nuqtai nazaridan jiddiy ish: har bir eski sahifadan yangisiga 301 yo'naltirish qilinmasa, Google'dagi o'rinlar yo'qolishi mumkin ([Google: sayt ko'chirish qo'llanmasi](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)).
+
+Xavfsizroq yo'l: brend nomingizning yangi yozilishini **qo'shimcha domen** sifatida band qiling va uni asosiy saytga 301 yo'naltiring. Shunda kim `şavkatov.uz` deb yozsa ham, asosiy saytga tushadi, SEO esa joyida qoladi.
 
 ### 2. URL'larni ASCII'da qoldiring
 
@@ -152,7 +167,7 @@ Punycode foydali texnologiya, lekin firibgarlar ham undan foydalanadi: tanish do
 
 ## Xulosa o'rniga
 
-Yangi alifbo domenlarni buzmaydi. Brauzerlar ş, ç, ö, ğ harflarini allaqachon tushunadi, .uz reyestri esa hozircha faqat eski lotin harflarini qabul qiladi. Shuning uchun `toshkent.uz` joyida qoladi, `toskent.uz` kabi g'alati variantlarga ham hojat yo'q.
+Yangi alifbo domenlarni buzmaydi. Brauzerlar ş, ç, ö, ğ harflarini allaqachon tushunadi, .uz'da esa bunday domenni Punycode ko'rinishida ochsa bo'ladi. `toshkent.uz` joyida qoladi, `toskent.uz` kabi g'alati variantlarga ham hojat yo'q. Faqat yodda tuting: `toşkent.uz` — butunlay boshqa domen, va uni birinchi bo'lib kim olsa, o'shaniki.
 
 Saytingiz qidiruvda qanday nom bilan topilayotganini bilmoqchi bo'lsangiz, [SEO xizmati](/services/) sahifasida ish tartibini ko'rishingiz mumkin. Domenlar mavzusi qiziq bo'lsa, [.io domeni nimani anglatishi](/blog/io-nima) haqidagi maqolani ham o'qing.
 
@@ -172,7 +187,7 @@ I looked into it. The situation is both better and worse than I expected.
 
 - **Browsers accept `toşkent.uz`.** Type it into the address bar and you won't get an error.
 - **But the browser translates it:** `toşkent.uz` → `xn--tokent-xjb.uz`. This conversion is called Punycode.
-- **You can't register such a domain under .uz today.** The rules only allow a–z, 0–9 and hyphens.
+- **You can register such a domain under .uz.** It's recorded in the registry in its `xn--` form. I bought şavkatov.uz exactly this way.
 - **`toshkent.uz` and `toşkent.uz` are two separate domains.** One word to us, two different addresses to the internet.
 
 ## What is changing in the new alphabet?
@@ -221,15 +236,28 @@ Whichever form you see, the request goes out in the `xn--` form.
 
 ## Can you register toşkent.uz?
 
-Not at the moment.
+**Yes, you can.** I tested it myself: I bought **şavkatov.uz**.
 
-Clause 54 of the .uz registration regulation says a domain name may consist only of **Latin letters a to z, digits 0 to 9 and the hyphen** ([cctld.uz regulation](https://cctld.uz/info/polru/)). Ş, ç, ö and ğ are not on the list, and there is no IDN clause. IANA's database lists no IDN tables for .uz either ([IANA](https://www.iana.org/domains/root/db/uz.html)).
+This is how it appears in WHOIS:
 
-I checked as well: as of 13 December 2026, `xn--tokent-xjb.uz` does not exist in DNS (NXDOMAIN). Clicking `toşkent.uz`, the browser translates the address correctly, but there's no website behind it.
+| Field | Value |
+|---|---|
+| Domain | XN--AVKATOV-8PB.UZ |
+| Status | ACTIVE |
+| Created | 13 December 2026 |
 
-So: **browsers understand the new letters; the .uz registry doesn't accept them yet.** The rules could change, but there has been no official announcement, so I won't guess.
+The registry stores not "şavkatov" but its Punycode form, `xn--avkatov-8pb`.
 
-Some international zones (such as .com) support IDN registration. Which letters are allowed depends on each zone's rules — ask your registrar before buying.
+Interestingly, this doesn't contradict the .uz rules. Clause 54 of the registration regulation says a domain name may consist only of **Latin letters a–z, digits 0–9 and the hyphen** ([cctld.uz regulation](https://cctld.uz/info/polru/)). `xn--avkatov-8pb` is made of exactly those characters. The rule never sees the ş — only its ASCII "translation".
+
+Two practical notes:
+
+- **Don't assume every registrar accepts such orders.** Ask before buying. Some may require you to enter the name directly in its `xn--...` form.
+- **Owning the domain doesn't mean a website is ready.** Until DNS and hosting are configured, it shows nothing. For example, clicking `toşkent.uz`, the browser translates the address correctly, but as of 13 December `xn--tokent-xjb.uz` hasn't been registered by anyone (DNS response: NXDOMAIN).
+
+Some international zones (such as .com) also support IDN registration. Which letters are allowed depends on each zone's rules.
+
+*Correction: the first version of this article, relying on the regulation text, said such domains couldn't be registered under .uz. In practice they can — I verified it with my own domain and corrected the text.*
 
 ## Why are toshkent.uz and toşkent.uz different domains?
 
@@ -240,7 +268,7 @@ To us they are two spellings of one word. To DNS:
 
 Two completely different strings. They can belong to different owners and point to different websites.
 
-If .uz ever accepts IDNs, businesses will face a new question: could someone else register your brand's new-alphabet spelling? For now it's theoretical, but worth watching official announcements.
+That raises a practical question for businesses: **could someone else register your brand's new-alphabet spelling?** If your name contains sh, ch, o' or g', the new spelling is a separate domain anyone could buy. That's exactly why I took şavkatov.uz.
 
 ## What about social media?
 
@@ -250,7 +278,9 @@ Short answer: Telegram and Instagram usernames accept only basic Latin letters, 
 
 ### 1. Don't rush to change your domain
 
-Your current domain works, and the law doesn't require changing it. A domain change is serious SEO work: without a 301 redirect from every old page to its new address, you can lose Google rankings ([Google: site moves with URL changes](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)).
+Your current domain works, and the law doesn't require changing it (I found no such requirement). A domain change is serious SEO work: without a 301 redirect from every old page to its new address, you can lose Google rankings ([Google: site moves with URL changes](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)).
+
+The safer route: register your brand's new spelling as an **extra domain** and 301-redirect it to your main site. Whoever types `şavkatov.uz` lands on the main site, and your SEO stays intact.
 
 ### 2. Keep URLs in ASCII
 
@@ -272,7 +302,7 @@ Punycode is useful, but scammers use it too: they create addresses that look alm
 
 ## In place of a conclusion
 
-The new alphabet won't break domains. Browsers already understand ş, ç, ö and ğ, while the .uz registry currently accepts only the old Latin letters. So `toshkent.uz` stays where it is, and there's no need for odd variants like `toskent.uz`.
+The new alphabet won't break domains. Browsers already understand ş, ç, ö and ğ, and under .uz such domains can be registered in Punycode form. `toshkent.uz` stays where it is, and there's no need for odd variants like `toskent.uz`. Just remember: `toşkent.uz` is a completely different domain, and it belongs to whoever registers it first.
 
 To understand how your site is found in search, see the [SEO service](/services/) page. If domains interest you, read about [what the .io domain means](/blog/io-nima).
 

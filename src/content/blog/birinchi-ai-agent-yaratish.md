@@ -5,7 +5,6 @@ description: "Python'da buyurtma holatini tekshiradigan AI agent yarating: to'li
 description_en: "Build a Python AI agent that checks an order status: complete code, setup steps, tool calling, and tests for common failure cases."
 date: 2026-09-17
 draft: false
-image: "/blog/birinchi-ai-agent-yaratish-blog-1600x900.jpg"
 type: educational
 tags: ["AI agentlar", "Python", "avtomatlashtirish", "dasturchilar"]
 tldr: "Birinchi AI agent uchun bitta aniq vazifa, uni bajaradigan vosita va to'xtash sharti yetarli boshlanish bo'ladi. Bu qo'llanmada Python yordamida shartli buyurtmalar holatini tekshiradigan agent quramiz. Model qaysi vositani chaqirishni tanlaydi, Python ma'lumotni qaytaradi, agent esa natijani tushuntiradi."
@@ -13,8 +12,6 @@ tldr_en: "Start your first AI agent with one clear task, a tool that can carry i
 ---
 
 <div class="content-uz">
-
-![Birinchi AI agent: bitta bajarilgan vazifaga ulangan metall kub va 01 raqami](/blog/birinchi-ai-agent-yaratish-blog-1600x900.jpg)
 
 “Biznesim uchun AI agent qilmoqchiman” degan fikr bilan kod ochsangiz, birinchi savol baribir qoladi: unga aynan qaysi ishni topshirasiz?
 
@@ -162,8 +159,6 @@ Keyingi qadam sifatida shu agentga suhbat tarixini yoki haqiqiy ma'lumot manbasi
 </div>
 
 <div class="content-en" style="display: none;">
-
-![First AI agent: a metal cube connected to one completed task beside the number 01](/blog/birinchi-ai-agent-yaratish-blog-1600x900.jpg)
 
 “I want an AI agent for my business” still leaves the first practical question unanswered: what exactly should it do?
 
